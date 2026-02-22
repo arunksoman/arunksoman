@@ -1,0 +1,93 @@
+baseURL: https://example.org/
+languageCode: en-us
+title: Arun K S
+
+module:
+  imports:
+    - path: github.com/imfing/hextra
+
+# Hextra Theme Configuration
+params:
+  # Navbar settings
+  navbar:
+    displayTitle: true
+    displayLogo: false
+    # logo:
+    #   path: images/logo.svg
+    #   dark: images/logo-dark.svg
+    #   link: /
+    #   width: 40
+    #   height: 20
+
+  # Page settings
+  page:
+    # full (100%), wide (90rem), normal (1280px)
+    width: wide
+
+  # Theme mode
+  theme:
+    # light | dark | system
+    default: system
+    displayToggle: true
+
+  # Search
+  search:
+    enable: true
+    type: flexsearch
+
+    flexsearch:
+      # index page by: content | summary | heading | title
+      index: content
+      # full | forward | reverse | strict
+      tokenize: forward
+
+  # Edit page link
+  editURL:
+    enable: false
+    # base: "https://github.com/username/repo/edit/main"
+
+  # Footer
+  footer:
+    displayCopyright: true
+    displayPoweredBy: true
+
+# Hugo content management
+markup:
+  # Table of contents settings
+  tableOfContents:
+    startLevel: 2
+    endLevel: 3
+    ordered: false
+  
+  # Goldmark is Hugo's markdown renderer
+  goldmark:
+    renderer:
+      unsafe: true
+  highlight:
+    noClasses: false
+
+# Navigation Menu
+menu:
+  main:
+    - name: Documentation
+      pageRef: /docs
+      weight: 1
+    - name: Search
+      weight: 2
+      params:
+        type: search
+    # - name: GitHub
+    #   weight: 3
+    #   url: "https://github.com/username/repo"
+    #   params:
+    #     icon: github
+
+  # Sidebar extra links (optional)
+  sidebar:
+    - name: More
+      params:
+        type: separator
+      weight: 1
+    # - name: "About"
+    #   pageRef: "/about"
+    #   weight: 2

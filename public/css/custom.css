@@ -1,0 +1,123 @@
+/* Custom Elasticsearch/Kibana Dev Tools Syntax Highlighting */
+
+/* HTTP Method Colors - Kibana-style */
+.http-method-get { 
+  color: #50fa7b !important; 
+  font-weight: 600; 
+}
+
+.http-method-post { 
+  color: #f1fa8c !important; 
+  font-weight: 600; 
+}
+
+.http-method-put { 
+  color: #8be9fd !important; 
+  font-weight: 600; 
+}
+
+.http-method-delete { 
+  color: #ff5555 !important; 
+  font-weight: 600; 
+}
+
+.http-method-patch { 
+  color: #ffb86c !important; 
+  font-weight: 600; 
+}
+
+.http-method-head { 
+  color: #bd93f9 !important; 
+  font-weight: 600; 
+}
+
+/* Elasticsearch endpoint styling */
+.es-endpoint { 
+  color: #f8f8f2 !important; 
+  opacity: 0.9;
+}
+
+/* JSON Syntax Highlighting - Dark Theme */
+:is(html[class~="dark"] *) .json-key {
+  color: #8be9fd;
+}
+
+:is(html[class~="dark"] *) .json-string {
+  color: #f1fa8c;
+}
+
+:is(html[class~="dark"] *) .json-number {
+  color: #bd93f9;
+}
+
+:is(html[class~="dark"] *) .json-boolean {
+  color: #ff79c6;
+}
+
+:is(html[class~="dark"] *) .json-null {
+  color: #ff5555;
+}
+
+/* JSON Syntax Highlighting - Light Theme */
+.json-key {
+  color: #0077aa;
+  font-weight: 500;
+}
+
+.json-string {
+  color: #669900;
+}
+
+.json-number {
+  color: #aa5d00;
+}
+
+.json-boolean {
+  color: #dd4a68;
+}
+
+.json-null {
+  color: #cf222e;
+}
+
+/* Enhanced JSON highlighting for dark theme (fallback for Chroma) */
+:is(html[class~="dark"] *) .highlight .language-json .token.property {
+  color: #8be9fd;
+}
+
+:is(html[class~="dark"] *) .highlight .language-json .token.string {
+  color: #f1fa8c;
+}
+
+:is(html[class~="dark"] *) .highlight .language-json .token.number {
+  color: #bd93f9;
+}
+
+:is(html[class~="dark"] *) .highlight .language-json .token.boolean {
+  color: #ff79c6;
+}
+
+:is(html[class~="dark"] *) .highlight .language-json .token.null {
+  color: #ff5555;
+}
+
+/* Light theme JSON colors (fallback for Chroma) */
+.highlight .language-json .token.property {
+  color: #0077aa;
+}
+
+.highlight .language-json .token.string {
+  color: #669900;
+}
+
+.highlight .language-json .token.number {
+  color: #aa5d00;
+}
+
+.highlight .language-json .token.boolean {
+  color: #dd4a68;
+}
+
+.highlight .language-json .token.null {
+  color: #cf222e;
+}
